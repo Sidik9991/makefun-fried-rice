@@ -5,3 +5,4 @@ makefun-keypair.json
 wallet.json
 *.keypair.json
 node_modules/
+kit/
