@@ -29,6 +29,10 @@ Changes made because of the Uji:
 - Shrink order reordered: the serving line (rice amount) is now dropped only as a last resort, after tip-shortening — v1's run had dropped the rice amount entirely, which would have weakened criterion 1. v3 lands at 996 chars with nothing dropped.
 - Trimmed "pinch white pepper" → "white pepper" and "Fold in spring onions" → "Fold in onions" to fit under the cap without losing any required part.
 
-## Submission
+## Submission — BUILD COMPLETE, awaiting main-session bundle/submit
 
-- (to be filled after submit)
+- Build done by subagent 2b1f7769-05fc-4d55-b704-3e2a9d4b5a81 (this session). Repo: https://github.com/Sidik9991/makefun-fried-rice @ a98fcacf983de49b5de36542bbf30a42af16c3f9 (ls-remote == HEAD verified). GitHub About verified: public, homepage = bounty page, topics incl. makefun, description mentions make.fun.
+- Local run: main.ts exit 0, 996 chars / 1002 bytes, all 5 self-audits OK, no shrink. UJI PASSES (see above).
+- NOT submitted by the subagent: kit rule — a Muse subagent's usage rows are written only once its run completes. `bundle --dry-run` confirms 0 usage rows attached for this session and that the top-level agent must run the SELECT with its own agent_id and each subagent's, then bundle and submit. Do NOT submit the bundle without --muse-usage.
+- Main-session handoff: bundle with --repo ~/workspace/makefun-fried-rice --system-prompt ~/workspace/system/system_prompt.md --effort default --prompt-file prompt.txt --prompt-origin handed-off --prompt-via "scheduled watch run; james 2026-11-29 09:06 WIB sweep-clean instruction" --harness Muse --provider meta --model muse-spark-1.3 --mcp none --muse-usage <rows for agent 743c09d4-4ad2-4131-a6e5-f3a81f032435 + subagent 2b1f7769-05fc-4d55-b704-3e2a9d4b5a81>. Sessions found by dry-run: this subagent's (~/agents/agent-2b1f7769-05fc-4d55-b704-3e2a9d4b5a81/sessions/2b1f7769-05fc-4d55-b704-3e2a9d4b5a81.jsonl), parent watch session 743c09d4, plus 664e66ca and 1 more. Then check (all must pass), submit with --competition u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e --source Sidik9991/makefun-fried-rice --commit a98fcacf983de49b5de36542bbf30a42af16c3f9 --title "The Seriously Upgraded Fried Rice Recipe" --keypair ~/.makefun/keypairs/fried-rice.json --bundle transcripts.tar.gz, verify server status.
+- Quota at build time: can_submit true, 5/day left. Blind round slot open until 2026-12-02T23:23:07Z — submit before then to catch round 1.
