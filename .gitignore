@@ -1,0 +1,7 @@
+.tmp/
+transcripts.tar.gz
+muse-usage.jsonl
+makefun-keypair.json
+wallet.json
+*.keypair.json
+node_modules/
